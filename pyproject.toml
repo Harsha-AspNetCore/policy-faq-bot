@@ -1,0 +1,18 @@
+[project]
+name = "policy-faq-bot"
+version = "0.1.0"
+description = "Answers employee questions from the handbook with citations, and logs the rest for HR."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-chroma>=1.2.0",
+    "langchain-core>=1.9.7",
+    "langchain-google-genai>=4.6.1",
+    "langchain-ollama>=1.2.0",
+    "langchain-text-splitters>=1.2.0",
+    "pydantic>=2.14.4",
+    "pypdf>=7.4.2",
+    "python-dotenv>=1.2.5",
+    "streamlit>=1.69.0",
+]
